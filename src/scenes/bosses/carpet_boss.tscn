@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://gameplay/ferris_boss.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/original/carpet.png" id="2_texture"]
+
+[node name="CarpetBoss" type="Node2D" node_paths=PackedStringArray("preview")]
+z_index = -4
+script = ExtResource("1_script")
+kind = 2
+preview = NodePath("Sprite")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("2_texture")
+centered = false
+region_enabled = true
+region_rect = Rect2(448, 0, 112, 32)

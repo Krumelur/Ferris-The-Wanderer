@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://gameplay/ferris_player.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/original/game.png" id="2_texture"]
+
+[node name="Ferris" type="Node2D" node_paths=PackedStringArray("sprite")]
+z_index = -1
+script = ExtResource("1_script")
+sprite = NodePath("Sprite")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("2_texture")
+centered = false
+region_enabled = true
+region_rect = Rect2(112, 240, 16, 16)

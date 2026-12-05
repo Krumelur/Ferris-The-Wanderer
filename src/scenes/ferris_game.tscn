@@ -1,0 +1,83 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/ferris_game.gd" id="1_game"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_01.tscn" id="level_01"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_02.tscn" id="level_02"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_03.tscn" id="level_03"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_04.tscn" id="level_04"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_05.tscn" id="level_05"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_06.tscn" id="level_06"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_07.tscn" id="level_07"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_08.tscn" id="level_08"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_09.tscn" id="level_09"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_10.tscn" id="level_10"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_11.tscn" id="level_11"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_12.tscn" id="level_12"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_13.tscn" id="level_13"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_14.tscn" id="level_14"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_15.tscn" id="level_15"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_16.tscn" id="level_16"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_17.tscn" id="level_17"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_18.tscn" id="level_18"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_19.tscn" id="level_19"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_20.tscn" id="level_20"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_21.tscn" id="level_21"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_22.tscn" id="level_22"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_23.tscn" id="level_23"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_24.tscn" id="level_24"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_25.tscn" id="level_25"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_26.tscn" id="level_26"]
+[ext_resource type="PackedScene" path="res://scenes/levels/level_27.tscn" id="level_27"]
+[ext_resource type="Resource" path="res://assets/original/art.tres" id="3_art"]
+[ext_resource type="Script" path="res://gameplay/ferris_audio.gd" id="4_audio"]
+[ext_resource type="AudioStream" path="res://assets/music/mopz/lsc_title.mp3" id="title_music"]
+[ext_resource type="AudioStream" path="res://assets/music/mopz/lsc_ingame.mp3" id="stage_music"]
+[ext_resource type="AudioStream" path="res://assets/music/mopz/lsc_boss.mp3" id="boss_music"]
+[ext_resource type="AudioStream" path="res://assets/original/collect.wav" id="collect"]
+[ext_resource type="AudioStream" path="res://assets/original/shoot.wav" id="shoot"]
+[ext_resource type="AudioStream" path="res://assets/original/land.wav" id="land"]
+[ext_resource type="AudioStream" path="res://assets/original/jump.wav" id="jump"]
+[ext_resource type="AudioStream" path="res://assets/original/helicopter.wav" id="helicopter"]
+[ext_resource type="AudioStream" path="res://assets/original/hit.wav" id="hit"]
+[ext_resource type="AudioStream" path="res://assets/original/step.wav" id="step"]
+[ext_resource type="AudioStream" path="res://assets/original/boss_bee.wav" id="boss_bee"]
+[ext_resource type="AudioStream" path="res://assets/original/boss_foot.wav" id="boss_foot"]
+[ext_resource type="AudioStream" path="res://assets/original/boss_carpet.wav" id="boss_carpet"]
+
+[node name="Ferris" type="Node2D" node_paths=PackedStringArray("audio")]
+script = ExtResource("1_game")
+art = ExtResource("3_art")
+levels = Array[PackedScene]([ExtResource("level_01"), ExtResource("level_02"), ExtResource("level_03"), ExtResource("level_04"), ExtResource("level_05"), ExtResource("level_06"), ExtResource("level_07"), ExtResource("level_08"), ExtResource("level_09"), ExtResource("level_10"), ExtResource("level_11"), ExtResource("level_12"), ExtResource("level_13"), ExtResource("level_14"), ExtResource("level_15"), ExtResource("level_16"), ExtResource("level_17"), ExtResource("level_18"), ExtResource("level_19"), ExtResource("level_20"), ExtResource("level_21"), ExtResource("level_22"), ExtResource("level_23"), ExtResource("level_24"), ExtResource("level_25"), ExtResource("level_26"), ExtResource("level_27")])
+audio = NodePath("Audio")
+
+[node name="Audio" type="Node" parent="." node_paths=PackedStringArray("music", "voices", "helicopter", "bee")]
+script = ExtResource("4_audio")
+effects = Dictionary[StringName, AudioStream]({&"collect": ExtResource("collect"), &"shoot": ExtResource("shoot"), &"land": ExtResource("land"), &"jump": ExtResource("jump"), &"helicopter": ExtResource("helicopter"), &"hit": ExtResource("hit"), &"step": ExtResource("step"), &"boss_bee": ExtResource("boss_bee"), &"boss_foot": ExtResource("boss_foot"), &"boss_carpet": ExtResource("boss_carpet")})
+music = NodePath("Music")
+music_cues = Dictionary[int, AudioStream]({1: ExtResource("title_music"), 2: ExtResource("stage_music"), 3: ExtResource("boss_music")})
+voices = [NodePath("Effect1"), NodePath("Effect2"), NodePath("Effect3"), NodePath("Effect4")]
+helicopter = NodePath("Helicopter")
+bee = NodePath("Bee")
+
+[node name="Music" type="AudioStreamPlayer" parent="Audio"]
+volume_db = -8.0
+
+[node name="Effect1" type="AudioStreamPlayer" parent="Audio"]
+volume_db = -10.0
+
+[node name="Effect2" type="AudioStreamPlayer" parent="Audio"]
+volume_db = -10.0
+
+[node name="Effect3" type="AudioStreamPlayer" parent="Audio"]
+volume_db = -10.0
+
+[node name="Effect4" type="AudioStreamPlayer" parent="Audio"]
+volume_db = -10.0
+
+[node name="Helicopter" type="AudioStreamPlayer" parent="Audio"]
+volume_db = -10.0
+
+[node name="Bee" type="AudioStreamPlayer" parent="Audio"]
+volume_db = -10.0
+
+[connection signal="finished" from="Audio/Music" to="Audio" method="_on_music_finished"]

@@ -1,0 +1,233 @@
+ ┌┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┬┐
+ ├┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┤
+ ├┼┼┼┼███████████┐┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┤
+ ├┼┼┼┼███████████│┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┤
+ ├┼┼┼┼██┌────────┘┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┤
+ ├┼┼┼┼████┐┼███████┐┼██████┐┼┼██████┐┼┼██┐┼███████┐┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┤
+ ├┼┼┼┼████│┼██┌────┘┼██┼┼┼██┐┼██┼┼┼██┐┼██│┼██┌────┘┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┤
+ ├┼┼┼┼██┌─┘┼██│┼┼┼┼┼┼██┼┼┼██│┼██┼┼┼██│┼██│┼██│┼┼┼┼┼┼┼┼┼┌─────────────────────╖┤
+ ├┼┼┼┼██│┼┼┼████┐┼┼┼┼██┼┼██┌┘┼██┼┼██┌┘┼██│┼███████┐┼┼┼┼│Copyright (c) 1993 by║┤
+ ├┼┼┼┼██│┼┼┼██┌─┘┼┼┼┼█████┌┘┼┼█████┌┘┼┼██│┼┼┼┼┼┼██│┼┼┼┼╘══╕        ╔═════════╝┤
+ ├┼┼┼┼██│┼┼┼███████┐┼██┌─███┐┼██┌─███┐┼██│┼███████│┼┼┼┼┼┼┼│MEGAHACK║┼┼┼┼┼┼┼┼┼┼┤
+ ├┼┼┼┼└─┘┼┼┼└──────┘┼└─┘┼└──┘┼└─┘┼└──┘┼└─┘┼└──────┘┼V2.0┼┼╘════════╝┼┼┼┼┼┼┼┼┼┼┤
+ │┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼┼│
+ ├┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┴┤
+ │   /    /   /     /    /    /    /    /    /    /    /    /    /    /    /  │
+ │ /    /   ╔═╦═╗ ╦  ╦ ╔══  /  ╦ / ╦ ╔══╗ ╔═╗╦ ╔═╗  ╔══  ╔═╗  ╔══  ╔═╗   /    │
+ │    /    /  ║ / ║  ║ ║  /    ║   ║/║  ║/║ ║║/║ ╚╗/║   /║ ║ /║   /║ ║ /    / │
+ │  /    /    ║   ╠══╣ ╠═    / ║ ╦/║ ╠══╣ ║ ║║ ║ ╔╝ ╠═/  ╠═╩╗ ╠═   ╠═╩╗   /   │
+ │/    /    / ╩  /╩  ╩/╚═══/   ╚═╩═╝ ╩  ╩ ╩ ╚╝ ╚═╝  ╚═══ ╩  ╩ ╚═══ ╩  ╩ /    /│
+ │   /    /    /    /    /    /    /    /    /    /    /    /    /    /    /  │
+ └─────────────────────┬──────────────────────────────────┬───────────────────┘
+                       │ INSTRUCTIONS and TROUBLESHOOTING │
+                       └──────────────────────────────────┘
+
+
+                                    CHAPTERS:
+                                    ---------
+
+                               1. About the game
+                               2. Credits
+                               3. Requirements and recommendations
+                               4. Getting started
+                               5. Keyboard layout
+                               6. Playing the game
+                               7. Hints on the game
+                               8. Troubleshooting
+                               9. Contacting MEGAHACK
+                              10. Additional notes
+
+
+                               1. About the game:
+                               ------------------
+
+First note that "Ferris - The Wanderer" is FREEWARE and may be copied and up-
+loaded to BBSs. Always keep in mind that MEGAHACK has a COPYRIGHT on the game
+itself and on all other programs and files coming with it. We would appreciate
+it a lot if this game gets spread widely, but only as a COMPLETE package, with-
+out any changes, add-ons and other things like that.
+
+
+                                   2. Credits:
+                                   -----------
+
+               Coding.............CHROME (Game, Editor)
+                                  STEEL  (Sprite routines, Module player)
+
+               Graphix............CHROME
+                                  PANIC
+
+               Levels.............CHROME
+                                  PANIC
+
+      This game was coded in Turbo Pascal 7.0 with many Assembler routines
+          implemented. Portions copyrighted to BORLAND INTERNATIONAL.
+
+
+                      3. Requirements and recommendations:
+                      ------------------------------------
+
+                     - 386 based computer
+                     - fast VGA board (2500 chars/ms or more)
+                     - about 500 KB of free memory
+                     - AdLib for sound FX (optional)
+                     - Sound Blaster for music (optional)
+                     - Joystick (optinal)
+
+
+                              4. Getting started:
+                              -------------------
+
+Before running the game the first time, you have to configure it according to
+your hardware. Do this by starting SETUP.EXE. After this procedure is finished
+you may run the game.
+Some words about the SETUP program:
+
+  - Music       Either chose "NONE" or "SOUND BLASTER".
+                Currently only Sound Blaster support is provided for music.
+                If Sound Blaster is selected you have to specify the settings
+                of you board: DMA channel used, base address, interrupt number,
+                and samplerate of the music.
+
+  - Sound FX    If you have a AdLib or Sound Blaster card installed, select
+                "AdLib" otherwise change to "Speaker".
+
+  - Interlace   Chosing "Yes" causes the VGA board to slow down the frequency
+                at which a picture is displayed.
+                This will slow down the whole game, but it gives the
+                processor more time to do graphix and play music, so everything
+                will be a bit "smoother".
+                (Only select "Yes" if you have a slow CPU or VGA board!)
+
+  - Joystick    Chose "Yes" to use a joystick when playing.
+                (A digital joystick is highly recommended!)
+
+If you use "The Norton Commander" you may encounter problems using your
+Sound Blaster. Please read section 8: TROUBLESHOOTING!
+
+
+                             5.Keyboard layout:
+                             ------------------
+
+   -------  INPUT  -------                  ---  EVENT  ---
+Cursorkeys        Joystick                   Move Ferris
+CTRL              Button 1                   Jump
+ALT               Button 2                   Shoot
+Cursor down+CTRL  Joystick down+Button 1     Exit helicopter
+ESC                                          Suicide
+P                                            Pause
+SHIFT+S                                      Toggle sound on/off
+SHIFT+M                                      Toggle music on/off
+SHIFT+X                                      Quit
+
+
+                           6. Playing the game:
+                           --------------------
+
+I won't explain how to get thru all the levels! That's your job!
+Just move around using the keys shown above and try to get thru the 27 stages.
+After every level, you will get a levelcode which allows you to continue your
+quest in the level you got killed in, or you stopped playing.
+Levelcodes may be entered when you chose "Start new game" in the main menu.
+That's all for this section! "Ferris" is a game where it is up to YOU to
+figure out all the stuff! So, have fun!
+
+
+                           7. Hints on the game:
+                           ---------------------
+
+Killing monsters   : You may either shoot 'em, or, if you've got no weapon,
+                     simply jump onto them, but be careful: some of 'em don't
+                     even care if they are being shot at or jumped onto...they
+                     will instead kill you!
+Shooting           : Wouldn't it be nice to direct your shots? - Try it!
+Killing yourself   : Don't do this too often, also if there are plenty of
+                     possibilities! ;-)
+Getting extra lives: No, you won't get any lives for your score! You will get
+                     them by collecting small "Ferrises". One thing you should
+                     know about extra lives: Let's say you've got 2 lives at
+                     the beginning of a level. If you collect 2 extra lives
+                     in this level and get killed, you will again have 2 lives
+                     and not 3! The lives will only stay on your account, if
+                     you manage to get into the next level! Otherwise some of
+                     you would gain lives by collecting 2 of them and then
+                     get killed to collect thos 2 lives another time! (Yeah,
+                     of course I know, that YOU wouldn't do this, but believe
+                     me: some guys really do it! :-)))
+Levels             : As in real life: Always remember, that the easiest way
+                     may not always be the best!
+Secret levels      : Never mind, they do not exist...but maybe you will find
+                     something else which is equivalent to them...
+The cheat mode     : Well, just press... (did you really think I am this
+                     stupid?)
+                     Play the game and you will find out..I swear! :-)
+
+
+                            8. Troubleshooting:
+                            -------------------
+
+Sound Blaster music      : There may be a few bugs in the DMA transfer which
+                           make the music not sound clearly...as far as I have
+                           tested the game, this error only occurs when using
+                           the player under the NORTON COMMANDER!
+                           This is NOT DUE TO A BUG IN OUR ROUTINES!!!
+                           (Hopefully...) The same thing happens when playing
+                           games from LUCASARTS: Whenever digital sound is
+                           played and the game was started out of Norton
+                           Commander, it sound crappy...
+                           So: Just quit Norton Comanche and restart the game!
+
+The AdLib support        : On a VERY fast machine the sound FX _MAY_ hang.
+                           I had no possibility to test this...the fastest
+                           machine I used was a 486/50 VLB! ;-)
+
+The game runs too slow   : As described in the "Getting started" part, you
+                           may set the interlaced mode. If this doesn't help or
+                           if you don't want to do this, and the speed problem
+                           only occurs when music is turned on, try selecting
+                           a lower samplerate (Urgh!) or disable music
+                           completly!
+                           If this shows no effect, go and buy a faster
+                           machine with a fast VGA board! ;-) (Let's say,
+                           a 486/66 Local Bus! :-))))
+
+Keyboard works incorrectly:As far as I have tested the game, this bug only
+                           appears when the computer is extremly slow. In this
+                           case you won't be able to walk and jump at once!
+                           Can't do anything against it! Sorry! :-(
+
+RETURN key doesn't work  : This could be a bug of DOS...(one of many!)
+or junk appears when       If this error occurs, press the CTRL, SHIFT and
+entering levelcode         ALT keys a few times. Just "hack around wildly" on
+                           the left and right bottom side of your keyboard...
+
+The scrolling flickers   : This is due to a not 100% register compatible
+                           VGA board! Could fix it, if someone tells me
+                           the difference in the registers...
+
+
+                         9. Contacting MEGAHACK:
+                         -----------------------
+
+If you want to contact us - for what reason ever - just do so! Every message
+is welcomed! And keep in mind: We are looking for a musician and someone to
+draw us some nice picys!
+
+[1993 contact details omitted]
+
+
+                          10. Additional notes:
+                          ---------------------
+
+I don't know if these notes are really necessary, but it's better to tell you
+what's up!
+It's just because of the modules used in this game: Everything seen in
+"Ferris - The Wanderer" (this includes also the sound FX and the module player)
+was done by MEGAHACK! But the modules were taken from CDs and other sources.
+I only used modules with no copyrights in them, so nobody should complain
+because of ripping them!
+So, if a musician recognizes his module and he doesn't care what happens to
+his music, I want to thank him a lot! The modules are really good!
+If someone doesn't want his music being used by other people, I just may advise
+him to write a copyright in his next module! The other possibility is of course
+to contact us and make us a offer about composing music for us...

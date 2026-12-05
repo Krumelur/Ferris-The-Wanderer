@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="FerrisArt" format=3]
+
+[ext_resource type="Script" path="res://gameplay/ferris_art.gd" id="1_art"]
+[ext_resource type="Texture2D" path="res://assets/original/game.png" id="game"]
+[ext_resource type="Texture2D" path="res://assets/original/font.png" id="font"]
+[ext_resource type="Texture2D" path="res://assets/original/panel.png" id="panel"]
+[ext_resource type="Texture2D" path="res://assets/original/title.png" id="title"]
+[ext_resource type="Texture2D" path="res://assets/original/records.png" id="records"]
+[ext_resource type="Texture2D" path="res://assets/original/password.png" id="password"]
+[ext_resource type="Texture2D" path="res://assets/original/intro_team.png" id="intro_team"]
+[ext_resource type="Texture2D" path="res://assets/original/intro_logo.png" id="intro_logo"]
+[ext_resource type="Texture2D" path="res://assets/original/bedroom.png" id="bedroom"]
+[ext_resource type="Texture2D" path="res://assets/original/ending.png" id="ending"]
+[ext_resource type="Texture2D" path="res://assets/original/bee.png" id="bee"]
+[ext_resource type="Texture2D" path="res://assets/original/foot.png" id="foot"]
+[ext_resource type="Texture2D" path="res://assets/original/carpet.png" id="carpet"]
+
+[resource]
+script = ExtResource("1_art")
+game = ExtResource("game")
+font = ExtResource("font")
+panel = ExtResource("panel")
+title = ExtResource("title")
+records = ExtResource("records")
+password = ExtResource("password")
+intro_team = ExtResource("intro_team")
+intro_logo = ExtResource("intro_logo")
+bedroom = ExtResource("bedroom")
+ending = ExtResource("ending")
+bee = ExtResource("bee")
+foot = ExtResource("foot")
+carpet = ExtResource("carpet")

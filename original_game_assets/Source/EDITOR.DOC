@@ -1,0 +1,54 @@
+ збббббббббббббббббббббббббббббббббббббббббббббббббббббббббббббббббббббббббббб©
+ цееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееее╢
+ цеееешшшшшшшшшшш©ееееееееееееееееееееееееееееееееееееееееееееееееееееееееееее╢
+ цеееешшшшшшшшшшшЁееееееееееееееееееееееееееееееееееееееееееееееееееееееееееее╢
+ цеееешшзддддддддыееееееееееееееееееееееееееееееееееееееееееееееееееееееееееее╢
+ цеееешшшш©ешшшшшшш©ешшшшшш©еешшшшшш©еешш©ешшшшшшш©еееееееееееееееееееееееееее╢
+ цеееешшшшЁешшзддддыешшееешш©ешшееешш©ешшЁешшзддддыеееееееееееееееееееееееееее╢
+ цеееешшздыешшЁеееееешшееешшЁешшееешшЁешшЁешшЁееееееееезддддддддддддддддддддд╥╢
+ цеееешшЁееешшшш©еееешшеешшзыешшеешшзыешшЁешшшшшшш©ееееЁCopyright (c) 1993 by╨╢
+ цеееешшЁееешшздыеееешшшшшзыеешшшшшзыеешшЁеееееешшЁеееетмм╦        иммммммммм╪╢
+ цеееешшЁееешшшшшшш©ешшздшшш©ешшздшшш©ешшЁешшшшшшшЁеееееееЁMEGAHACK╨ееееееееее╢
+ цееееюдыеееюддддддыеюдыеюддыеюдыеюддыеюдыеюддддддыеV2.0еетмммммммм╪ееееееееее╢
+ ЁееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееееЁ
+ цаааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааааа╢
+ Ё   /    /   /     /    /    /    /    /    /    /    /    /    /    /    /  Ё
+ Ё /    /   имкм╩ к  к имм  /  к / к имм╩ им╩к им╩  имм  им╩  имм  им╩   /    Ё
+ Ё    /    /  ╨ / ╨  ╨ ╨  /    ╨   ╨/╨  ╨/╨ ╨╨/╨ х╩/╨   /╨ ╨ /╨   /╨ ╨ /    / Ё
+ Ё  /    /    ╨   лмм╧ лм    / ╨ к/╨ лмм╧ ╨ ╨╨ ╨ и╪ лм/  лмй╩ лм   лмй╩   /   Ё
+ Ё/    /    / й  /й  й/хммм/   хмйм╪ й  й й х╪ хм╪  хммм й  й хммм й  й /    /Ё
+ Ё   /    /    /    /    /    /    /    /    /    /    /    /    /    /    /  Ё
+ юдддддддддддддддддддддддддддддбддддддддддддддбддддддддддддддддддддддддддддддды
+                               Ё LEVEL EDITOR Ё
+                               юдддддддддддддды
+
+
+                          Some words from the coder
+                          -------------------------
+
+The level editor for "Ferris - The Wanderer" was not made for public use, so
+you mustn't expect a absolutely 100% user friendly piece of code! Please always
+keep this in mind when working with the editor!
+
+                                                     CHROME
+
+                               Using the editor
+                               ----------------
+
+There are some rules you have to obey when creating or changing levels:
+
+  - The most left column of a level cannot be seen during the game, so it's
+    best to put a wall there.
+  - Make sure that "Ferris" as well as an "Exit sign" is placed somewhere in
+    the level, otherwise you won't have too much fun...that means, lots of
+    shit will happen! ;-) ("Ferris" can only be placed within the first half
+    of the first screen of a level!)
+  - Be sure to check out the movements of the monsters! All monsters move
+    differently! The green monster e.g. won't turn around if there's a wall
+    left or right of it; it will turn if there's NO wall UNDER it!
+    But...you will find out! :-)
+
+Okay...for the keys start the editor and press ALT+H!
+
+                      And now: Have fun!!!
+                                                     CHROME 18/10/93
